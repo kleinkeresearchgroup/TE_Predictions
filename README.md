@@ -1,1 +1,2 @@
-# TE_Predictions
+# thermoelectricpredictions
+ThermoElectric Predictions
